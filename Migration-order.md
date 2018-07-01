@@ -2,6 +2,8 @@ Since there are relations between NetBox models, the migration must follow a str
 
 A graphical representation of the whole model could be found [here](https://github.com/goebelmeier/racktables2netbox/blob/master/netbox-2.3.4-model.png)
 
+![NetBox Model](https://github.com/goebelmeier/racktables2netbox/blob/master/netbox-2.3.4-model.png)
+
 ## DCIM
 * TenantGroup
 * Tenant
