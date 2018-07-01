@@ -14,9 +14,9 @@ Since there are relations between NetBox models, the migration must follow a str
 * DeviceRole
 * DeviceType
 * Devices
-** PDUs
-** Console Servers
-** any other devices
+    * PDUs
+    * Console Servers
+    * any other devices
 * more to come
 
 ## IPAM
