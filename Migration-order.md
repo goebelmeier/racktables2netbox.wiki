@@ -1,5 +1,6 @@
 Since there are relations between NetBox models, the migration must follow a strict order. I try to structure the order here using a hierarchy. 
 
+A graphical representation of the whole model could be found [here](https://github.com/goebelmeier/racktables2netbox/blob/master/netbox-2.3.4-model.png)
 
 ## DCIM
 * TenantGroup
