@@ -23,6 +23,8 @@ A graphical representation of the whole model could be found [here](https://gith
 * PowerConnection
 * ConsoleConnection
 * Interface
+
+## IPAM
 * IPAddress
 * Provider
 * Circuit
@@ -30,8 +32,8 @@ A graphical representation of the whole model could be found [here](https://gith
 * VLAN
 * Prefix
 * Aggregate
+
+## Virtualization
 * ClusterGroup
 * Cluster
 * VirtualMachine
-
-## IPAM
