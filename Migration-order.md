@@ -26,9 +26,6 @@ A graphical representation of the whole model could be found [here](https://gith
 
 ## IPAM
 * IPAddress
-* Provider
-* Circuit
-* CircuitTermination
 * VLAN
 * Prefix
 * Aggregate
@@ -37,3 +34,8 @@ A graphical representation of the whole model could be found [here](https://gith
 * ClusterGroup
 * Cluster
 * VirtualMachine
+
+## Circuits
+* Provider
+* Circuit
+* CircuitTermination
