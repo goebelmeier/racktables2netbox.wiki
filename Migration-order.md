@@ -16,10 +16,22 @@ A graphical representation of the whole model could be found [here](https://gith
 * Platform
 * DeviceRole
 * DeviceType
-* Devices
-    * PDUs
-    * Console Servers
-    * any other devices
-* more to come
+* Device
+    * PDU
+    * Console Server
+    * any other device
+* PowerConnection
+* ConsoleConnection
+* Interface
+* IPAddress
+* Provider
+* Circuit
+* CircuitTermination
+* VLAN
+* Prefix
+* Aggregate
+* ClusterGroup
+* Cluster
+* VirtualMachine
 
 ## IPAM
